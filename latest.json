@@ -1,7 +1,7 @@
 {
- "version": "3.4",
- "notes": "SEA CLIPS Auto Clipper 3.4: Publisher renewal moves to the website Tools page. Fixes and improvements.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.4.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.4.zip.sig",
+ "version": "3.5",
+ "notes": "SEA CLIPS Auto Clipper 3.5: Publisher uploads are submitted to joinseaclips.com automatically. Laptop key for licenses, new GTA layouts, warm up fixes.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.zip.sig",
  "size_mb": 13
 }
