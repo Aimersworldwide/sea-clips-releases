@@ -1,7 +1,7 @@
 {
- "version": "3.5.1",
- "notes": "SEA CLIPS Auto Clipper 3.5.1: Static IP now comes from the Surfshark app (USA New York 1, 2, 3, 5), the tool installs and opens the app itself. Normal New York if it fails, never two VPNs at once. Save buttons with clear Saved messages, Gmail logged in mark, pages fit every screen size, safe update with self check.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.1.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.1.zip.sig",
+ "version": "3.5.2",
+ "notes": "SEA CLIPS Auto Clipper 3.5.2: Gmail shows \"Gmail connected\" after login (Gmail box locked), write your own hashtags with Suggested tags, Home opens the campaign you worked on last, queue shows which campaign is being made. Static IP from the Surfshark app (New York 1, 2, 3, 5), the tool installs Surfshark itself, never two VPNs at once, Saved messages, pages fit every screen.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.2.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.2.zip.sig",
  "size_mb": 13
 }
