@@ -1,7 +1,7 @@
 {
- "version": "3.5.2",
- "notes": "SEA CLIPS Auto Clipper 3.5.2: Gmail shows \"Gmail connected\" after login (Gmail box locked), write your own hashtags with Suggested tags, Home opens the campaign you worked on last, queue shows which campaign is being made. Static IP from the Surfshark app (New York 1, 2, 3, 5), the tool installs Surfshark itself, never two VPNs at once, Saved messages, pages fit every screen.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.2.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.2.zip.sig",
- "size_mb": 13
+ "version": "3.5.3",
+ "notes": "SEA CLIPS Auto Clipper 3.5.3: new Home stats (task circle, Today, Week, 7 days, Month and calendar), a target set to start after another no longer waits when that one's videos are paused, Street follows its main person with 25 to 35 s clips, and a clean start with a fresh Political of USA target.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.3.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.3.zip.sig",
+ "size_mb": 14
 }
