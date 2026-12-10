@@ -1,7 +1,7 @@
 {
- "version": "3.5.3",
- "notes": "SEA CLIPS Auto Clipper 3.5.3: new Home stats (task circle, Today, Week, 7 days, Month and calendar), a target set to start after another no longer waits when that one's videos are paused, Street follows its main person with 25 to 35 s clips, and a clean start with a fresh Political of USA target.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.3.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.3.zip.sig",
+ "version": "3.5.4",
+ "notes": "SEA CLIPS Auto Clipper 3.5.4: a video that makes no progress for 60 minutes is skipped so the line never stops, and on Tool B old non Political videos leave the line once so Political of USA clips are made first.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.4.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.4.zip.sig",
  "size_mb": 14
 }
