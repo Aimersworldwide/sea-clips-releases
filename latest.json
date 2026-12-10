@@ -1,7 +1,7 @@
 {
- "version": "3.5.6",
- "notes": "SEA CLIPS Auto Clipper 3.5.6: problems reach the admin by themselves (errors, login problems and a short tool report, no passwords); Log in and Read channels try the Gmail's own static IP only, with a clear message; a busy tool no longer shows as a login problem.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.6.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.6.zip.sig",
+ "version": "3.5.7",
+ "notes": "SEA CLIPS Auto Clipper 3.5.7: VPN fix for laptops where Windows tools were not found (static IPs could not connect); problem reports now show the VPN tools status.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.7.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.7.zip.sig",
  "size_mb": 14
 }
