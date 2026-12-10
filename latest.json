@@ -1,7 +1,7 @@
 {
- "version": "3.5.8",
- "notes": "SEA CLIPS Auto Clipper 3.5.8: the admin can ask any clipper's tool for a fresh problem report (Get report now); the laptop ID never changes after an update, so no surprise sign outs.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.8.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.8.zip.sig",
+ "version": "3.5.9",
+ "notes": "SEA CLIPS Auto Clipper 3.5.9: Publisher VPN is WireGuard only (Surfshark app and other VPNs are turned off). On first start the tool checks every static IP and USA location on this laptop and shows only the working ones on each Gmail card, plus No VPN. Each card shows VPN connected / disconnected; Gmails on the same IP share one connection; if a static fails the nearest working USA location is used, and the next day the same one.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.9.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.9.zip.sig",
  "size_mb": 14
 }
