@@ -1,7 +1,7 @@
 {
- "version": "3.5.7",
- "notes": "SEA CLIPS Auto Clipper 3.5.7: VPN fix for laptops where Windows tools were not found (static IPs could not connect); problem reports now show the VPN tools status.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.7.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.7.zip.sig",
+ "version": "3.5.8",
+ "notes": "SEA CLIPS Auto Clipper 3.5.8: the admin can ask any clipper's tool for a fresh problem report (Get report now); the laptop ID never changes after an update, so no surprise sign outs.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.8.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.8.zip.sig",
  "size_mb": 14
 }
