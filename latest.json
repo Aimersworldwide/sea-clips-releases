@@ -1,7 +1,7 @@
 {
- "version": "3.5.4",
- "notes": "SEA CLIPS Auto Clipper 3.5.4: a video that makes no progress for 60 minutes is skipped so the line never stops, and on Tool B old non Political videos leave the line once so Political of USA clips are made first.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.4.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.4.zip.sig",
+ "version": "3.5.5",
+ "notes": "SEA CLIPS Auto Clipper 3.5.5: Publisher upgrades. Each Gmail has its own static IP, download time and Save button; one Drive link can be shared by all Gmails without repeat videos; Log in connects the Gmail's static IP first and reads channels on it; missing channels are read again; cleaner Gmail and Surfshark status.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.5.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.5.5.zip.sig",
  "size_mb": 14
 }
