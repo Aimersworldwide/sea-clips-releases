@@ -1,7 +1,7 @@
 {
- "version": "3.6.4",
- "notes": "SEA CLIPS Auto Clipper 3.6.4: Publisher can now upload clips already on the laptop (Daily time: 'Use clips already on this laptop'), with Open folder and Copy path; each clip is deleted after upload. Download from Drive stays the default. Includes 3.6.3 VPN changes.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.4.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.4.zip.sig",
+ "version": "3.6.5",
+ "notes": "SEA CLIPS Auto Clipper 3.6.5: Publisher sends each uploaded link to joinseaclips.com within a minute, even while other uploads are still running. Wrong saved static IPs are fixed by themselves, and the VPN check no longer accepts a location whose IP did not change. YouTube upload waits up to 2 minutes for a slow Studio page.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.5.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.5.zip.sig",
  "size_mb": 14
 }
