@@ -1,7 +1,7 @@
 {
- "version": "3.6.0",
- "notes": "SEA CLIPS Auto Clipper 3.6.0: Publisher VPN now tries every Surfshark USA location (statics and about 24 cities) on this laptop and shows only the ones that work; pick one per Gmail (it saves by itself). If it does not connect for 10 minutes, another working USA location is used. Before every connect the tool clears old Surfshark adapters, stuck addresses and old tunnels by itself (Windows asks Yes once after this update). Also: faster YouTube upload finish, Drive upload retries on internet blips, no more false 'tool is busy' login errors.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.0.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.0.zip.sig",
+ "version": "3.6.1",
+ "notes": "SEA CLIPS Auto Clipper 3.6.1: Publisher page no longer blinks or jumps after saving a Gmail card. Warm up now shows channels and total time today (for example 35/40 ch \u00b7 2h 15m).",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.1.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.1.zip.sig",
  "size_mb": 14
 }
