@@ -1,7 +1,7 @@
 {
- "version": "3.6.2",
- "notes": "SEA CLIPS Auto Clipper 3.6.2: after Gmail login, reading channels no longer fails with 'browser has been closed' (waits and tries again). Includes 3.6.1: no page blink after save, warm up time shown.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.2.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.2.zip.sig",
+ "version": "3.6.3",
+ "notes": "SEA CLIPS Auto Clipper 3.6.3: Publisher VPN: the location check runs once (first start) or when you press the single Check VPN locations button; it now really tests internet through each location and updates the list only when it finishes. Every Gmail card shows the same working list. New Connect / Disconnect button on each card to test a location. Warm up and uploading turn the VPN off after each Gmail. Includes 3.6.1 and 3.6.2 fixes.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.3.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.3.zip.sig",
  "size_mb": 14
 }
