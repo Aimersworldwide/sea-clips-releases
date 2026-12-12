@@ -1,6 +1,6 @@
 {
- "version": "1.0.2",
- "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.2.exe",
- "sha256": "d89cdd9519f81f6cef71e6c5f1a252c76e1d53d8888ab2433a45acc4a1c9cc5d",
- "notes": "SEA CLIPS AGENT 1.0.2: Monster Lab login shows by itself (Logged in as ... with a tick), every action shows a message, no reload during login, updates install by themselves from now on."
+ "version": "1.0.3",
+ "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.3.exe",
+ "sha256": "641f57961469acfed760290100abe70bf663fd17740e3b2d4be03418247adef2",
+ "notes": "SEA CLIPS AGENT 1.0.3: Auto login. If Monster Lab logs out, the agent logs in again by itself (email and password locked by Windows, or Google). Google and Discord login windows now open inside the agent."
 }
