@@ -1,6 +1,6 @@
 {
- "version": "1.0.1",
- "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.1.exe",
- "sha256": "f2426b361f7b4197248f5a3d0ee899d87f8dbf046a0ce2ace36625a7cf484591",
- "notes": "SEA CLIPS AGENT 1.0.1: the website menu is now SEA CLIPS Agent (its own place, apart from Sync Center)."
+ "version": "1.0.2",
+ "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.2.exe",
+ "sha256": "d89cdd9519f81f6cef71e6c5f1a252c76e1d53d8888ab2433a45acc4a1c9cc5d",
+ "notes": "SEA CLIPS AGENT 1.0.2: Monster Lab login shows by itself (Logged in as ... with a tick), every action shows a message, no reload during login, updates install by themselves from now on."
 }
