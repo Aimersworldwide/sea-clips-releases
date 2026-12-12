@@ -1,6 +1,6 @@
 {
- "version": "1.0.6",
- "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.6.exe",
- "sha256": "dfd3411ff416c78c689b23f5dc4e92a8787ea543f953b2f783f90db596e4852c",
- "notes": "SEA CLIPS AGENT 1.0.6: checks for updates every 30 minutes. Includes 1.0.5 (Monster Lab accounts and earnings for the Agent page)."
+ "version": "1.0.7",
+ "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.7.exe",
+ "sha256": "1cd14894ab150301ebd0d49c950d6e1a312e4cfead6577a1b72d7e241bacc804",
+ "notes": "SEA CLIPS AGENT 1.0.7: never stays stuck (Monster Lab pages that do not answer are given up, a stuck round is dropped after 15 minutes, the website still sees the laptop while it waits). Activity and today's counts are kept after a restart."
 }
