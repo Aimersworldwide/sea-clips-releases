@@ -1,6 +1,6 @@
 {
- "version": "1.0.4",
- "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.4.exe",
- "sha256": "03b1081d2953c6f7eff6e2d03679cddbb215760e454067ce037e72183807ef97",
- "notes": "SEA CLIPS AGENT 1.0.4: rests when there is no work (Monster Lab closed, one small check every 30 seconds), wakes within a minute when work comes. Lives in the tray: closing the window keeps it working. Starts quietly with Windows. Includes 1.0.3 auto login."
+ "version": "1.0.5",
+ "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.5.exe",
+ "sha256": "3e6b02ef4cfe8b98e4cbc1387a146d645685bebf3aa2704635c76a9a46802b0c",
+ "notes": "SEA CLIPS AGENT 1.0.5: every 2 hours reads the Monster Lab account list and the joined campaigns' submissions (views and earnings, only after the lock) for the Agent page. Results are sent without taking new work by mistake."
 }
