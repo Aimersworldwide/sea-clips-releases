@@ -1,6 +1,6 @@
 {
- "version": "1.0.5",
- "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.5.exe",
- "sha256": "3e6b02ef4cfe8b98e4cbc1387a146d645685bebf3aa2704635c76a9a46802b0c",
- "notes": "SEA CLIPS AGENT 1.0.5: every 2 hours reads the Monster Lab account list and the joined campaigns' submissions (views and earnings, only after the lock) for the Agent page. Results are sent without taking new work by mistake."
+ "version": "1.0.6",
+ "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.6.exe",
+ "sha256": "dfd3411ff416c78c689b23f5dc4e92a8787ea543f953b2f783f90db596e4852c",
+ "notes": "SEA CLIPS AGENT 1.0.6: checks for updates every 30 minutes. Includes 1.0.5 (Monster Lab accounts and earnings for the Agent page)."
 }
