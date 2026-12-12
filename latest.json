@@ -1,7 +1,7 @@
 {
- "version": "3.6.5",
- "notes": "SEA CLIPS Auto Clipper 3.6.5: Publisher sends each uploaded link to joinseaclips.com within a minute, even while other uploads are still running. Wrong saved static IPs are fixed by themselves, and the VPN check no longer accepts a location whose IP did not change. YouTube upload waits up to 2 minutes for a slow Studio page.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.5.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.5.zip.sig",
+ "version": "3.6.6",
+ "notes": "SEA CLIPS Auto Clipper 3.6.6: Long videos are no longer skipped as stuck while the tool double checks unsure words, so slow laptops finish them. A video that does get stuck is not taken again from the sheet.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.6.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.6.zip.sig",
  "size_mb": 14
 }
