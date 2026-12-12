@@ -1,6 +1,6 @@
 {
- "version": "1.0.0",
- "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.0.exe",
- "sha256": "0adfbe9b25a0aabbce1ccac176117bdbb890fac18cf84c172975dcc75a026dce",
- "notes": "SEA CLIPS AGENT 1.0.0: Monster Lab verification codes, Verify after All Done, and verified link submits for joinseaclips.com."
+ "version": "1.0.1",
+ "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.1.exe",
+ "sha256": "f2426b361f7b4197248f5a3d0ee899d87f8dbf046a0ce2ace36625a7cf484591",
+ "notes": "SEA CLIPS AGENT 1.0.1: the website menu is now SEA CLIPS Agent (its own place, apart from Sync Center)."
 }
