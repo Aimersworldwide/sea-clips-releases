@@ -1,6 +1,6 @@
 {
- "version": "1.0.9",
- "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.9.exe",
- "sha256": "5148406cc7c37aaebd41ceece1272e05c1e2a3f8eb88dd1874f0e7f11dd1dc19",
- "notes": "SEA CLIPS AGENT 1.0.9: waits for Monster Lab's link check (Verified account matched) before Submit, waits up to a minute for Submitted Successfully, reads Monster Lab's reason when it refuses. A limit, a slow net or a busy Monster Lab retries the link in 10 minutes instead of failing. Already submitted counts as done."
+ "version": "1.1.0",
+ "exe": "agent/SEA-CLIPS-AGENT-Setup-1.1.0.exe",
+ "sha256": "d26b4cfaebf8b9ca01d9fa56c0aabf9b44be7cc509721ec5072ef0a7823d111d",
+ "notes": "SEA CLIPS AGENT 1.1.0: Monster Lab earnings are read from the full Submissions list (Monster Lab's campaign filter shows an old copy), keeping only the joined campaign's rows."
 }
