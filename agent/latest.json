@@ -1,6 +1,6 @@
 {
- "version": "1.0.7",
- "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.7.exe",
- "sha256": "1cd14894ab150301ebd0d49c950d6e1a312e4cfead6577a1b72d7e241bacc804",
- "notes": "SEA CLIPS AGENT 1.0.7: never stays stuck (Monster Lab pages that do not answer are given up, a stuck round is dropped after 15 minutes, the website still sees the laptop while it waits). Activity and today's counts are kept after a restart."
+ "version": "1.0.8",
+ "exe": "agent/SEA-CLIPS-AGENT-Setup-1.0.8.exe",
+ "sha256": "7f69454991d6ff9bc67fc311927056c2ba3a0418eaf5e0f463711c573c2ca559",
+ "notes": "SEA CLIPS AGENT 1.0.8: link submit follows Monster Lab's real steps (JOIN CAMPAIGN, then SUBMIT CLIP, then the link form). Short TikTok links are turned into the full video link first."
 }
