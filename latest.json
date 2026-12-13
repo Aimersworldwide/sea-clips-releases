@@ -1,7 +1,7 @@
 {
- "version": "3.6.6",
- "notes": "SEA CLIPS Auto Clipper 3.6.6: Long videos are no longer skipped as stuck while the tool double checks unsure words, so slow laptops finish them. A video that does get stuck is not taken again from the sheet.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.6.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.6.zip.sig",
+ "version": "3.6.7",
+ "notes": "SEA CLIPS Auto Clipper 3.6.7: Videos likely to give very few clips (short videos, parodies and skits, or the main person rarely on screen) are moved to a new Skipped tab in the campaign sheet before download, so no time is wasted on them. The next 3 videos are now prepared ahead so the line does not wait.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.7.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.7.zip.sig",
  "size_mb": 14
 }
