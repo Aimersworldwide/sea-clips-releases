@@ -1,7 +1,7 @@
 {
- "version": "3.7.2",
- "notes": "SEA CLIPS Auto Clipper 3.7.2: Read channels is much faster (all channels in one go, seconds instead of minutes); a slow page no longer shows a false \"Login problem\" (clear message and one automatic retry); pages now wait up to 3 minutes on slow VPN.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.2.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.2.zip.sig",
+ "version": "3.7.3",
+ "notes": "SEA CLIPS Auto Clipper 3.7.3: new name \"Powered by AIMERS WORLDWIDE\"; fast Read channels and clear error messages (from 3.7.2).",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.3.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.3.zip.sig",
  "size_mb": 14
 }
