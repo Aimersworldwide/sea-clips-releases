@@ -1,7 +1,7 @@
 {
- "version": "3.6.8",
- "notes": "SEA CLIPS Auto Clipper 3.6.8: New Channel Tools in the Publisher. Create new channels on a Gmail (the tool suggests names), put one logo on all selected channels or a black logo on unselected ones, paste description codes (@username CODE) and the tool puts them on each channel, copy usernames in one click, and remove a channel from the tool so Read channels does not bring it back. Everything runs on that Gmail's own VPN.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.8.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.6.8.zip.sig",
+ "version": "3.7.0",
+ "notes": "SEA CLIPS Auto Clipper 3.7.0: Read channels now also fills the @username of brand new channels; WireGuard setup works on laptops whose user folder has a space in its name; Sea Clips links can be held until a set time and then sent together.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.0.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.0.zip.sig",
  "size_mb": 14
 }
