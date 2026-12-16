@@ -1,7 +1,7 @@
 {
- "version": "3.7.4",
- "notes": "SEA CLIPS Auto Clipper 3.7.4: uploads finish the started round even after Chrome closes, the internet drops, the laptop turns off or the day changes; download counter; Read channels keeps your ticks and new channels come ticked; Channel Tools code works on every channel; new channels confirmed from YouTube; quiet day stops live clips.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.4.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.4.zip.sig",
+ "version": "3.7.5",
+ "notes": "SEA CLIPS Auto Clipper 3.7.5: channels connect to joinseaclips.com (Working channels, codes placed by themselves, stop requests, new channels sent for verification); Show list with Working / New / Stopped; progress bars for every task; warm up days; new channels 3 at a time; low views check; scrolling never changes times or numbers.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.5.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.5.zip.sig",
  "size_mb": 14
 }
