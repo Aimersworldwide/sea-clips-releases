@@ -1,7 +1,7 @@
 {
- "version": "3.7.3",
- "notes": "SEA CLIPS Auto Clipper 3.7.3: new name \"Powered by AIMERS WORLDWIDE\"; fast Read channels and clear error messages (from 3.7.2).",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.3.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.3.zip.sig",
+ "version": "3.7.4",
+ "notes": "SEA CLIPS Auto Clipper 3.7.4: uploads finish the started round even after Chrome closes, the internet drops, the laptop turns off or the day changes; download counter; Read channels keeps your ticks and new channels come ticked; Channel Tools code works on every channel; new channels confirmed from YouTube; quiet day stops live clips.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.4.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.4.zip.sig",
  "size_mb": 14
 }
