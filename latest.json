@@ -1,7 +1,7 @@
 {
- "version": "3.7.7",
- "notes": "SEA CLIPS Auto Clipper 3.7.7: Pause / Resume / Stop on every running task; upload first, then Channel Tools, then warm up; Channel Tools keeps working after you close its window; Select mode, Copy usernames, Full report and week views (Week 2 \u00b7 Day 1 of 7, counting from 0 each week); @username opens the channel; Stop changes only that line (no freeze); Gmail cards open and close; auto-save; number boxes fixed (How many up to 30); new channels checked and made again if YouTube did not confirm; update check every 15 minutes; nightly Google Drive backup.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.7.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.7.zip.sig",
+ "version": "3.7.8",
+ "notes": "SEA CLIPS Auto Clipper 3.7.8: your Publisher tab now has the same NOW / NEXT and PROBLEMS boxes and the Pause / Resume bar as the clippers' Publisher (same code); upload progress shows 3 of 10; small text fixes. Your VPN system is not changed.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.8.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.8.zip.sig",
  "size_mb": 14
 }
