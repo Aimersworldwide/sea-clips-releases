@@ -1,7 +1,7 @@
 {
- "version": "3.7.8",
- "notes": "SEA CLIPS Auto Clipper 3.7.8: your Publisher tab now has the same NOW / NEXT and PROBLEMS boxes and the Pause / Resume bar as the clippers' Publisher (same code); upload progress shows 3 of 10; small text fixes. Your VPN system is not changed.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.8.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.8.zip.sig",
+ "version": "3.7.9",
+ "notes": "SEA CLIPS Auto Clipper 3.7.9: website codes are placed on all channels first, then the VPN closes and the tool tells the website straight away (retries every minute, never places the same code twice); cards show last week's views and new / waiting for verification counts; New channels waiting in the top stats; Warm up On / Off; VPN check running shown on the card. Your VPN system is not changed.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.9.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.9.zip.sig",
  "size_mb": 14
 }
