@@ -1,7 +1,7 @@
 {
- "version": "3.7.9",
- "notes": "SEA CLIPS Auto Clipper 3.7.9: website codes are placed on all channels first, then the VPN closes and the tool tells the website straight away (retries every minute, never places the same code twice); cards show last week's views and new / waiting for verification counts; New channels waiting in the top stats; Warm up On / Off; VPN check running shown on the card. Your VPN system is not changed.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.9.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.9.zip.sig",
+ "version": "3.8.0",
+ "notes": "SEA CLIPS Auto Clipper 3.8.0: uploads always go first. Website codes, logos and new channels wait and start by themselves after the uploads. Also in this update: codes are reported to the website right after the VPN closes (no repeated codes), last week views, new / waiting counts, Warm up On / Off. Your VPN system is not changed.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.0.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.0.zip.sig",
  "size_mb": 14
 }
