@@ -1,7 +1,7 @@
 {
- "version": "3.7.5",
- "notes": "SEA CLIPS Auto Clipper 3.7.5: channels connect to joinseaclips.com (Working channels, codes placed by themselves, stop requests, new channels sent for verification); Show list with Working / New / Stopped; progress bars for every task; warm up days; new channels 3 at a time; low views check; scrolling never changes times or numbers.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.5.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.5.zip.sig",
+ "version": "3.7.6",
+ "notes": "SEA CLIPS Auto Clipper 3.7.6: low views review counts 7 days from the first upload (Day X of 7), stays until you decide, stopping a channel makes and submits its replacement by itself; Website Connected line; VPN check starts after the current Gmail and nothing else touches the VPN while it runs; Publisher update fix for laptops with SSL errors.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.6.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.7.6.zip.sig",
  "size_mb": 14
 }
