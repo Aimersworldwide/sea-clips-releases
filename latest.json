@@ -1,7 +1,7 @@
 {
- "version": "3.8.0",
- "notes": "SEA CLIPS Auto Clipper 3.8.0: uploads always go first. Website codes, logos and new channels wait and start by themselves after the uploads. Also in this update: codes are reported to the website right after the VPN closes (no repeated codes), last week views, new / waiting counts, Warm up On / Off. Your VPN system is not changed.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.0.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.0.zip.sig",
+ "version": "3.8.1",
+ "notes": "SEA CLIPS Auto Clipper 3.8.1: a website code that was placed and accepted is never placed again (unless the admin asks for a redo). Uploads still go first. Your VPN system is not changed.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.1.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.1.zip.sig",
  "size_mb": 14
 }
