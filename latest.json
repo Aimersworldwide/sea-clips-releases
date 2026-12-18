@@ -1,7 +1,7 @@
 {
- "version": "3.8.1",
- "notes": "SEA CLIPS Auto Clipper 3.8.1: a website code that was placed and accepted is never placed again (unless the admin asks for a redo). Uploads still go first. Your VPN system is not changed.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.1.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.1.zip.sig",
+ "version": "3.8.2",
+ "notes": "SEA CLIPS Auto Clipper 3.8.2: the last channel in a list is never hidden any more (the count and the list always match). A channel moved to New that is not on the website is sent for verification by itself. Accepted website codes are not placed again; uploads go first. Your VPN system is not changed.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.2.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.2.zip.sig",
  "size_mb": 14
 }
