@@ -1,7 +1,7 @@
 {
- "version": "3.8.5",
- "notes": "SEA CLIPS Auto Clipper 3.8.5: when the admin sets a campaign for this laptop, every Gmail uses it (locked, with a note). Channels moved to another laptop's campaign are removed here and never get uploads. When a Gmail's campaign changes, its Drive link is cleared and the old campaign's clips are put aside (not deleted). Your VPN system is not changed.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.5.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.5.zip.sig",
+ "version": "3.8.6",
+ "notes": "SEA CLIPS Auto Clipper 3.8.6: new My requests box. See your open verification and stop requests from the website, cancel a wrong channel (Cancel or Cancel all), channels whose code was sent show Code sent. Wrong channel? Cancel it and add the right one.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.6.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.6.zip.sig",
  "size_mb": 14
 }
