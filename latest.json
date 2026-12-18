@@ -1,7 +1,7 @@
 {
- "version": "3.8.4",
- "notes": "SEA CLIPS Auto Clipper 3.8.4: new channels that were not made (VPN stopped the batch) no longer count in the 3 per 6 hours and try again by themselves after 15 minutes. A short internet hiccup is no longer read as a VPN change. Your VPN system is not changed.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.4.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.4.zip.sig",
+ "version": "3.8.5",
+ "notes": "SEA CLIPS Auto Clipper 3.8.5: when the admin sets a campaign for this laptop, every Gmail uses it (locked, with a note). Channels moved to another laptop's campaign are removed here and never get uploads. When a Gmail's campaign changes, its Drive link is cleared and the old campaign's clips are put aside (not deleted). Your VPN system is not changed.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.5.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.5.zip.sig",
  "size_mb": 14
 }
