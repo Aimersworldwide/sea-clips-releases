@@ -1,7 +1,7 @@
 {
- "version": "3.8.7",
- "notes": "SEA CLIPS Auto Clipper 3.8.7: the Home Drive box now shows for every campaign whose clips go to Drive, also when no Drive folder was chosen (found by its name). Includes the My requests box from 3.8.6.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.7.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.7.zip.sig",
+ "version": "3.8.8",
+ "notes": "SEA CLIPS Auto Clipper 3.8.8: DOVY clips get a bold black band hook taken from what DOVY says (or the vlog's own title), the 4:3 video drops DOVY's own captions, more clips per video. The Publisher tab's Daily upload switch now keeps a change made from outside.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.8.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.8.8.zip.sig",
  "size_mb": 14
 }
