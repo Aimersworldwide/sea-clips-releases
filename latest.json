@@ -1,7 +1,7 @@
 {
- "version": "3.9.1",
- "notes": "SEA CLIPS 3.9.1 + Publisher 1.8.1: a new website code for a channel is placed right away, even if that channel had a code before (it used to wait up to 3 days). Clippers who use clips already on the laptop now see on every Gmail how many clips are in that Gmail's folder. Update checks no longer hit GitHub's hourly limit.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.1.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.1.zip.sig",
+ "version": "3.9.2",
+ "notes": "SEA CLIPS 3.9.2 + Publisher 1.8.2: the VPN now connects when the laptop is on battery (power cut), and Windows Defender / Firewall allow WireGuard. Download Auto Retry: if the internet is off at download time, the download is not moved to tomorrow; it retries every 5 minutes and the upload starts by itself when the clips arrive, the same night.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.2.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.2.zip.sig",
  "size_mb": 14
 }
