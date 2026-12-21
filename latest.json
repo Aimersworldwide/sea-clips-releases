@@ -1,7 +1,7 @@
 {
- "version": "3.9.2",
- "notes": "SEA CLIPS 3.9.2 + Publisher 1.8.2: the VPN now connects when the laptop is on battery (power cut), and Windows Defender / Firewall allow WireGuard. Download Auto Retry: if the internet is off at download time, the download is not moved to tomorrow; it retries every 5 minutes and the upload starts by itself when the clips arrive, the same night.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.2.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.2.zip.sig",
- "size_mb": 14
+ "version": "3.9.3",
+ "notes": "SEA CLIPS 3.9.3 + Publisher 1.8.3: new Premium Style for every campaign (bold captions with a bump on each new line, the spoken word in a new colour each clip, numbers highlighted, no background box, and a big two colour title that pops in at the top for the whole clip). New campaign OPB Andrew Blum (The Business of Weather) with its 13 approved clips and Clip Pool; it makes clips only when started.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.3.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.3.zip.sig",
+ "size_mb": 15
 }
