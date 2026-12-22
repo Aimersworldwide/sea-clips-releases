@@ -1,7 +1,7 @@
 {
- "version": "3.9.4",
- "notes": "SEA CLIPS 3.9.4 + Publisher 1.8.4: better clips for every campaign. Saved captions are checked again so repeated or missing words are fixed. Zoom and motion now move smoothly through the whole clip, also in Classic. Classic keeps the camera on the person speaking and skips moments where only a listener is on screen. Split screen sources no longer show a strip of the other side. Music is a little lower. Targets can run one after another.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.4.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.4.zip.sig",
+ "version": "3.9.5",
+ "notes": "SEA CLIPS 3.9.5 + Publisher 1.8.5: Publisher fixes. Every stopped channel now gets exactly one new channel in its place, even when the website or internet is slow, and stops that could not reach the website are sent again by themselves. New channel names are never repeated. The tool stays smooth when you stop channels while clips are rendering. Reports and website codes reach the website every minute, even during long uploads and warm up.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.5.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.5.zip.sig",
  "size_mb": 15
 }
