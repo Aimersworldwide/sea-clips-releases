@@ -1,7 +1,7 @@
 {
- "version": "3.9.8",
- "notes": "SEA CLIPS 3.9.8 + Publisher 1.8.8: channels that came back to this laptop are cleared from the removed list, so uploads and codes work on them again, and a channel whose name is only its username is still found in the Gmail's channel list. Includes all 3.9.7 fixes.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.8.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.8.zip.sig",
- "size_mb": 15
+  "version": "3.9.9",
+  "notes": "Internet chalta ho aur DNS band ho to bhi tool ruke ga nahi (DNS backup). Net error par upload skip nahi hogi, internet aate hi dobara.",
+  "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.9.zip",
+  "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.9.zip.sig",
+  "size_mb": 15
 }
