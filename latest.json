@@ -1,7 +1,7 @@
 {
- "version": "3.9.6",
- "notes": "SEA CLIPS 3.9.6 + Publisher 1.8.6: a new channel is sent to the website for verification only once, so it never lands on two verification cards. Includes all 3.9.5 fixes: one new channel per stop, stops resent by themselves, unique names, smooth stop, reports every minute.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.6.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.6.zip.sig",
+ "version": "3.9.7",
+ "notes": "SEA CLIPS 3.9.7 + Publisher 1.8.7: a channel that was just made is never removed by mistake as 'moved to another laptop', and a channel removed that way comes back by itself when the website lists it for this laptop again, so its code gets placed. The home screen circle now shows the target whose clips are being made right now.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.7.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.7.zip.sig",
  "size_mb": 15
 }
