@@ -1,7 +1,7 @@
 {
-  "version": "3.9.9",
-  "notes": "Internet chalta ho aur DNS band ho to bhi tool ruke ga nahi (DNS backup). Net error par upload skip nahi hogi, internet aate hi dobara.",
-  "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.9.zip",
-  "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.9.9.zip.sig",
+  "version": "3.10.0",
+  "notes": "Upload Check: fail ya confirm na hone wali upload ko tool khud YouTube Studio mein dekhta hai. Mil jaye to sirf link submit, draft ho to Public, na mile to hi dobara upload (2 dafa tak). Har channel par aakhri upload ka waqt aur fail par Retry Upload button.",
+  "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.10.0.zip",
+  "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.10.0.zip.sig",
   "size_mb": 15
 }
