@@ -1,7 +1,7 @@
 {
- "version": "0.1.1",
- "version_code": 2,
- "exe": "mobile/SEA-CLIPS-Mobile-0.1.1.apk",
- "apk": "mobile/SEA-CLIPS-Mobile-0.1.1.apk",
- "sha256": "d5d43480fd2559f98d44270f26e53c40b16683872f3ad74b432dc06d6c0d9e2c"
+ "version": "0.1.2",
+ "version_code": 3,
+ "exe": "mobile/SEA-CLIPS-Mobile-0.1.2.apk",
+ "apk": "mobile/SEA-CLIPS-Mobile-0.1.2.apk",
+ "sha256": "43c4460378f975ee3a407ad0b554fb404e4a30dffb36cbd06f9a2a71a5cf6234"
 }
