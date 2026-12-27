@@ -1,6 +1,6 @@
 {
- "version": "1.1.0",
- "exe": "agent/SEA-CLIPS-AGENT-Setup-1.1.0.exe",
- "sha256": "d26b4cfaebf8b9ca01d9fa56c0aabf9b44be7cc509721ec5072ef0a7823d111d",
- "notes": "SEA CLIPS AGENT 1.1.0: Monster Lab earnings are read from the full Submissions list (Monster Lab's campaign filter shows an old copy), keeping only the joined campaign's rows."
+ "version": "1.2.0",
+ "exe": "agent/SEA-CLIPS-AGENT-Setup-1.2.0.exe",
+ "sha256": "69721fc7f5a8ea97659312ff7808d12a1cba0ed0d394866b34c9b9e95f132b60",
+ "notes": "SEA CLIPS AGENT 1.2.0: reads the live Monster Lab campaign list every 30 minutes and sends it to the website, so the Agent page Manual work can pick a campaign from a list."
 }
