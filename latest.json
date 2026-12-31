@@ -1,7 +1,7 @@
 {
- "version": "3.11.0",
- "notes": "Clip Registry: har clip ka record (kis video se, kis second se kis second tak, kaun sa device) Google Sheet mein, har mahine ki apni sheet. History page par naya \"Find source\" tab: clip ki file ya hamari upload ka link daalo, tool asal video ka link aur waqt bata deta hai.",
- "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.11.0.zip",
- "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.11.0.zip.sig",
+ "version": "3.11.1",
+ "notes": "Channel switch theek: lambi channel list mein naya channel ab milta hai (\"Channel not found\" wali ghalti). Description code save ki dobara tasdeeq. Drive: aik clip do dafa upload nahi hogi, aur pehle se bani doosri copy khud hat jayegi.",
+ "code_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.11.1.zip",
+ "sig_url": "https://raw.githubusercontent.com/Aimersworldwide/sea-clips-releases/main/updates/sea-clips-code-3.11.1.zip.sig",
  "size_mb": 15
 }
